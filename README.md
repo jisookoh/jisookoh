@@ -19,7 +19,7 @@
 <p align="center">
   <a href="https://jisookoh.github.io/ko">
     <img
-      src="https://raw.githubusercontent.com/jisookoh/jisookoh.github.io/main/docs/assets/limpy-preview.png"
+      src="https://raw.githubusercontent.com/jisookoh/jisookoh.github.io/main/docs/assets/limpy-demo.gif"
       alt="Limpy — 찾고, 만지고, 바로 쓰는 UI 도감"
       width="100%"
     />

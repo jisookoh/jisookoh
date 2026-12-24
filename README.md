@@ -18,11 +18,21 @@
 
 <p align="center">
   <a href="https://jisookoh.github.io/ko">
-    <img
-      src="https://raw.githubusercontent.com/jisookoh/jisookoh.github.io/main/docs/assets/limpy-demo.gif"
-      alt="Limpy — 찾고, 만지고, 바로 쓰는 UI 도감"
-      width="100%"
-    />
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://raw.githubusercontent.com/jisookoh/jisookoh.github.io/main/docs/assets/limpy-demo-dark.gif"
+      />
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="https://raw.githubusercontent.com/jisookoh/jisookoh.github.io/main/docs/assets/limpy-demo.gif"
+      />
+      <img
+        src="https://raw.githubusercontent.com/jisookoh/jisookoh.github.io/main/docs/assets/limpy-demo.gif"
+        alt="Limpy — 찾고, 만지고, 바로 쓰는 UI 도감"
+        width="100%"
+      />
+    </picture>
   </a>
 </p>
 
